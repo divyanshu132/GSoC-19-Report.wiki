@@ -1,4 +1,4 @@
-<img src="gsoc.png" style="width:30%;height:30%;float:left;" />
+<img src="https://raw.githubusercontent.com/divyanshu132/GSoC-19-Report/master/gsoc.png" style="width:30%;height:30%;float:left;" />
 <img src="sympy.png" style="width:25%;height:25%;float:right;margin-right:100px;" />
  
 
