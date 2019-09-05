@@ -1,5 +1,4 @@
-<img src="https://raw.githubusercontent.com/divyanshu132/GSoC-19-Report/master/gsoc.png" style="width:5%;height:5%;float:left;" />
-<img src="https://raw.githubusercontent.com/divyanshu132/GSoC-19-Report/master/sympy.png" style="width:5%;height:5%;float:right;margin-right:100px;" />
+<img src="https://raw.githubusercontent.com/divyanshu132/GSoC-19-Report/master/gsoc.png" style="width:5%;height:5%;float:left;" /> | <img src="https://raw.githubusercontent.com/divyanshu132/GSoC-19-Report/master/sympy.png" style="width:5%;height:5%;float:right;margin-right:100px;" />
  
 
 This page summarises the work that I have done during the GSoC period along with the links to PR's submitted in chronological order. See my [blog](http://divyanshu132.github.io) for weekly progress of the project.
